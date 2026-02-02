@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f6f8;
+}
+
+h1 {
+  text-align: center;
+  margin: 20px 0;
+}
+
+/* ---------- FORM ---------- */
+
+form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+form input,
+form select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #1d4ed8;
+}
+
+/* ---------- BOARD ---------- */
+
+.board {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  gap: 20px;
+}
+
+.column {
+  background: #e5e7eb;
+  padding: 10px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+.column h2 {
+  text-align: center;
+}
+
+/* ---------- CARD ---------- */
+
+.card {
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card.high {
+  border-left: 6px solid red;
+}
+
+.card.medium {
+  border-left: 6px solid orange;
+}
+
+.card.low {
+  border-left: 6px solid green;
+}
+
+.card-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.card-buttons button {
+  border: none;
+  background: #e5e7eb;
+  padding: 5px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.card-buttons button:hover {
+  background: #d1d5db;
+}
