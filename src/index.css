@@ -13,8 +13,6 @@ h1 {
   margin: 20px 0;
 }
 
-/* ---------- FORM ---------- */
-
 form {
   display: flex;
   gap: 10px;
@@ -42,7 +40,6 @@ form button:hover {
   background: #1d4ed8;
 }
 
-/* ---------- BOARD ---------- */
 
 .board {
   display: flex;
@@ -61,9 +58,6 @@ form button:hover {
 .column h2 {
   text-align: center;
 }
-
-/* ---------- CARD ---------- */
-
 .card {
   background: white;
   padding: 10px;

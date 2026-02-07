@@ -1,6 +1,6 @@
-import { useContext } from 'react';
-import { TaskContext } from '../context/TaskContext';
-import { TaskCard } from './TaskCard';
+import { useContext } from "react";
+import { TaskContext } from "../context/TaskContext";
+import { TaskCard } from "./TaskCard";
 
 export const Column = ({ status }) => {
   const { tasks } = useContext(TaskContext);
